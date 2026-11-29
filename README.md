@@ -1,3 +1,10 @@
+> [!NOTE]
+> **Historical Project — No Longer Maintained (Archiving)**
+>
+> **HTML5Search** is a historical Google App Engine application from 2012 (`HTML5Search.com`) that embedded Google Custom Search over a curated index of HTML5, CSS, and JavaScript learning resources. It is no longer actively maintained and is being archived for historical reference only.
+
+---
+
 Introduction
 ============
 
